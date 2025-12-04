@@ -1,0 +1,16 @@
+<svg width="800" height="800" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7c7b2"/>
+      <stop offset="100%" stop-color="#9b3b52"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Base shape -->
+  <path d="M110 300c10-40 40-70 90-90s120-15 160 5c35 18 55 45 55 75s-20 55-60 70c-45 17-110 20-165 5s-90-45-80-65z"
+        fill="url(#grad1)" />
+
+  <!-- White curved stripe -->
+  <path d="M150 290c40-30 90-40 150-25 30 8 55 20 75 35 5 4 5 10 0 12-4 2-12 0-20-4-30-15-75-25-115-20-25 3-50 10-70 22-12 7-25-4-20-20z"
+        fill="white" opacity="0.9" />
+</svg>
